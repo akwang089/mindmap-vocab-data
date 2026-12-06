@@ -2,5 +2,5 @@
   "version": 2,
   "updatedAt": "2026-12-06T12:49:45Z",
   "totalWords": 17,
-  "vocabUrl": "https://你的網域或GitHubRaw網址/vocab_data.json"
+  "vocabUrl": "https://raw.githubusercontent.com/akwang089/mindmap-vocab-data/refs/heads/main/vocab_data.json"
 }
