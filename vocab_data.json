@@ -1,0 +1,778 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-06T12:49:45Z",
+  "categories": [
+    {
+      "id": "junior_high_basic",
+      "name": "國中基礎",
+      "subtitle": "核心字族與日常高頻字彙",
+      "iconName": "graduationcap.fill",
+      "rootWordID": "create",
+      "isProOnly": false
+    },
+    {
+      "id": "toeic_core",
+      "name": "TOEIC 核心",
+      "subtitle": "商務合約、談判與財務情境",
+      "iconName": "briefcase.fill",
+      "rootWordID": "negotiate",
+      "isProOnly": false
+    },
+    {
+      "id": "toeic_advanced",
+      "name": "TOEIC 進階商務",
+      "subtitle": "跨國併購、法務與高階管理",
+      "iconName": "chart.line.uptrend.xyaxis",
+      "rootWordID": "acquire",
+      "isProOnly": true
+    }
+  ],
+  "words": [
+    {
+      "id": "negotiate",
+      "word": "negotiate",
+      "phonetic": "/nɪˈɡoʊʃieɪt/",
+      "partOfSpeech": "v.",
+      "meaningZh": "談判；協商；洽談",
+      "definitionEn": "To discuss something formally with others in order to reach an agreement.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "negotiate_ex1",
+          "sentenceEn": "The procurement manager managed to negotiate a lower price with the supplier.",
+          "sentenceZh": "採購經理設法與供應商談判出更低的價格。"
+        },
+        {
+          "id": "negotiate_ex2",
+          "sentenceEn": "Both parties will meet tomorrow to negotiate terms for the merger.",
+          "sentenceZh": "雙方將於明日會面洽談合併條款。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "negotiation",
+          "type": "derivative",
+          "explanationZh": "名詞形式，表示談判或協商過程。"
+        },
+        {
+          "targetWordID": "contract",
+          "type": "collocation",
+          "explanationZh": "常搭配為洽談或敲定合約內容。"
+        },
+        {
+          "targetWordID": "agreement",
+          "type": "collocation",
+          "explanationZh": "談判的目的通常是達成協議。"
+        },
+        {
+          "targetWordID": "implement",
+          "type": "collocation",
+          "explanationZh": "談判敲定後續便進入執行落實階段。"
+        },
+        {
+          "targetWordID": "strategy",
+          "type": "collocation",
+          "explanationZh": "進行商業談判時需要擬定對應策略。"
+        }
+      ]
+    },
+    {
+      "id": "negotiation",
+      "word": "negotiation",
+      "phonetic": "/nɪˌɡoʊʃiˈeɪʃn/",
+      "partOfSpeech": "n.",
+      "meaningZh": "談判；協商",
+      "definitionEn": "Formal discussion between people who are trying to reach an agreement.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "negotiation_ex1",
+          "sentenceEn": "After weeks of intense negotiation, they finally reached a consensus.",
+          "sentenceZh": "經過數週激烈的談判，他們終於達成共識。"
+        },
+        {
+          "id": "negotiation_ex2",
+          "sentenceEn": "Contract negotiations are expected to conclude before Friday.",
+          "sentenceZh": "合約談判預計將在週五前結束。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "negotiate",
+          "type": "derivative",
+          "explanationZh": "動詞原形，表示進行談判。"
+        },
+        {
+          "targetWordID": "agreement",
+          "type": "synonym",
+          "explanationZh": "協商的成果即為協議或共識。"
+        },
+        {
+          "targetWordID": "contract",
+          "type": "collocation",
+          "explanationZh": "商務中常指合約簽訂前的協商環節。"
+        },
+        {
+          "targetWordID": "strategy",
+          "type": "collocation",
+          "explanationZh": "談判策略是達成理想協議的關鍵。"
+        }
+      ]
+    },
+    {
+      "id": "implement",
+      "word": "implement",
+      "phonetic": "/ˈɪmplɪment/",
+      "partOfSpeech": "v.",
+      "meaningZh": "實施；貫徹；執行",
+      "definitionEn": "To put a plan, system, or decision into practical effect.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "implement_ex1",
+          "sentenceEn": "The board decided to implement the new security guidelines immediately.",
+          "sentenceZh": "董事會決定立即實施新的安全規範。"
+        },
+        {
+          "id": "implement_ex2",
+          "sentenceEn": "It takes thorough teamwork to implement the project successfully.",
+          "sentenceZh": "成功執行此專案需要周密的分工合作。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "implementation",
+          "type": "derivative",
+          "explanationZh": "名詞形式，指執行與落實的過程。"
+        },
+        {
+          "targetWordID": "strategy",
+          "type": "collocation",
+          "explanationZh": "常搭配為實施既定的商業策略。"
+        },
+        {
+          "targetWordID": "contract",
+          "type": "collocation",
+          "explanationZh": "履約時指執行合約內約定的項目。"
+        },
+        {
+          "targetWordID": "generate",
+          "type": "collocation",
+          "explanationZh": "實施新方案往往是為了產生營收效益。"
+        },
+        {
+          "targetWordID": "negotiate",
+          "type": "collocation",
+          "explanationZh": "談判達成的方案需轉交團隊落實執行。"
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "word": "implementation",
+      "phonetic": "/ˌɪmplɪmenˈteɪʃn/",
+      "partOfSpeech": "n.",
+      "meaningZh": "實施；履行；執行",
+      "definitionEn": "The process of putting a decision, plan, or agreement into effect.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "implementation_ex1",
+          "sentenceEn": "The implementation of the automated system reduced operating costs.",
+          "sentenceZh": "自動化系統的導入實施降低了營運成本。"
+        },
+        {
+          "id": "implementation_ex2",
+          "sentenceEn": "We encountered several obstacles during the policy's implementation.",
+          "sentenceZh": "我們在政策推動執行的過程中遭遇數個障礙。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "implement",
+          "type": "derivative",
+          "explanationZh": "動詞原形，意為付諸實行。"
+        },
+        {
+          "targetWordID": "strategy",
+          "type": "collocation",
+          "explanationZh": "指策略執行落地的整體進程。"
+        },
+        {
+          "targetWordID": "agreement",
+          "type": "collocation",
+          "explanationZh": "代表對於協議事項的具體履行。"
+        },
+        {
+          "targetWordID": "contract",
+          "type": "collocation",
+          "explanationZh": "合約條款在簽約後的實施過程。"
+        }
+      ]
+    },
+    {
+      "id": "revenue",
+      "word": "revenue",
+      "phonetic": "/ˈrevənuː/",
+      "partOfSpeech": "n.",
+      "meaningZh": "營收；稅收；營業收入",
+      "definitionEn": "The total amount of income generated by the sale of goods or services.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "revenue_ex1",
+          "sentenceEn": "Annual revenue grew by fifteen percent thanks to strong overseas sales.",
+          "sentenceZh": "得益於強勁的海外銷售，全年營收成長了百分之十五。"
+        },
+        {
+          "id": "revenue_ex2",
+          "sentenceEn": "The company reported record quarterly revenue yesterday morning.",
+          "sentenceZh": "該公司於昨天上午公布了創紀錄的季度營收。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "profit",
+          "type": "synonym",
+          "explanationZh": "兩者皆指財務所得，revenue為總收入，profit為淨利潤。"
+        },
+        {
+          "targetWordID": "loss",
+          "type": "antonym",
+          "explanationZh": "營業收入增加相對應的概念為經營虧損。"
+        },
+        {
+          "targetWordID": "generate",
+          "type": "collocation",
+          "explanationZh": "常搭配為產生營收或創造收入。"
+        },
+        {
+          "targetWordID": "strategy",
+          "type": "collocation",
+          "explanationZh": "公司常擬定提高營收的商業策略。"
+        }
+      ]
+    },
+    {
+      "id": "profit",
+      "word": "profit",
+      "phonetic": "/ˈprɑːfɪt/",
+      "partOfSpeech": "n.",
+      "meaningZh": "利潤；收益；盈利",
+      "definitionEn": "Financial gain that remains after all business costs have been deducted.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "profit_ex1",
+          "sentenceEn": "The enterprise posted a net profit in spite of economic headwinds.",
+          "sentenceZh": "儘管面臨經濟逆風，該企業仍實現了淨利潤。"
+        },
+        {
+          "id": "profit_ex2",
+          "sentenceEn": "Cutting overhead costs is a proven method to increase company profit.",
+          "sentenceZh": "縮減間接成本是增加公司利潤的有效方法。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "revenue",
+          "type": "synonym",
+          "explanationZh": "同屬財務收益，扣除成本後即為利潤。"
+        },
+        {
+          "targetWordID": "loss",
+          "type": "antonym",
+          "explanationZh": "表示盈利與虧損的反向關係。"
+        },
+        {
+          "targetWordID": "generate",
+          "type": "collocation",
+          "explanationZh": "搭配動詞表示為股東創造利潤。"
+        },
+        {
+          "targetWordID": "negotiate",
+          "type": "collocation",
+          "explanationZh": "洽談更佳交易條件旨在擴大利潤空間。"
+        }
+      ]
+    },
+    {
+      "id": "loss",
+      "word": "loss",
+      "phonetic": "/lɔːs/",
+      "partOfSpeech": "n.",
+      "meaningZh": "虧損；損失；喪失",
+      "definitionEn": "The disadvantage or negative result when expenses exceed earnings.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "loss_ex1",
+          "sentenceEn": "The subsidiary managed to minimize financial loss through restructuring.",
+          "sentenceZh": "該子公司透過組織重組設法將財務虧損降至最低。"
+        },
+        {
+          "id": "loss_ex2",
+          "sentenceEn": "Unexpected material shortages resulted in an operational loss.",
+          "sentenceZh": "意料之外的原物料短缺導致了營運虧損。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "profit",
+          "type": "antonym",
+          "explanationZh": "商業財報上盈餘與虧損為完全相反概念。"
+        },
+        {
+          "targetWordID": "revenue",
+          "type": "antonym",
+          "explanationZh": "營收不足覆蓋支出時將轉為虧損狀態。"
+        },
+        {
+          "targetWordID": "strategy",
+          "type": "collocation",
+          "explanationZh": "企業會制定風險策略以避免嚴重虧損。"
+        },
+        {
+          "targetWordID": "generate",
+          "type": "collocation",
+          "explanationZh": "不良投資或決策往往會產生虧損。"
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "word": "contract",
+      "phonetic": "/ˈkɑːntrækt/",
+      "partOfSpeech": "n.",
+      "meaningZh": "合約；契約",
+      "definitionEn": "A legally binding agreement between two or more parties.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "contract_ex1",
+          "sentenceEn": "Make sure you consult legal counsel before signing the contract.",
+          "sentenceZh": "在簽署合約之前，務必諮詢法律顧問。"
+        },
+        {
+          "id": "contract_ex2",
+          "sentenceEn": "The client decided to renew the service contract for another year.",
+          "sentenceZh": "客戶決定將服務合約再續約一年。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "negotiate",
+          "type": "collocation",
+          "explanationZh": "洽談合約條款是商業往來的常規流程。"
+        },
+        {
+          "targetWordID": "agreement",
+          "type": "synonym",
+          "explanationZh": "兩者近義，合約通常具更強法律拘束力。"
+        },
+        {
+          "targetWordID": "implement",
+          "type": "collocation",
+          "explanationZh": "合約敲定後便需依約實行義務。"
+        },
+        {
+          "targetWordID": "negotiation",
+          "type": "collocation",
+          "explanationZh": "名詞搭配指簽約前的合約協商。"
+        }
+      ]
+    },
+    {
+      "id": "agreement",
+      "word": "agreement",
+      "phonetic": "/əˈɡriːmənt/",
+      "partOfSpeech": "n.",
+      "meaningZh": "協定；協議；共識",
+      "definitionEn": "An arrangement or promise negotiated between two or more parties.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "agreement_ex1",
+          "sentenceEn": "The trade agreement will lower tariffs on imported electronic components.",
+          "sentenceZh": "該貿易協定將降低進口電子元件的關稅。"
+        },
+        {
+          "id": "agreement_ex2",
+          "sentenceEn": "We have reached an informal agreement on project milestones.",
+          "sentenceZh": "我們已就專案里程碑達成了口頭共識。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "contract",
+          "type": "synonym",
+          "explanationZh": "同指共識條款，契約更偏向法律文書。"
+        },
+        {
+          "targetWordID": "negotiate",
+          "type": "collocation",
+          "explanationZh": "透過談判溝通以達成雙方協議。"
+        },
+        {
+          "targetWordID": "negotiation",
+          "type": "derivative",
+          "explanationZh": "協商環節產生的最終共識成果。"
+        },
+        {
+          "targetWordID": "implement",
+          "type": "collocation",
+          "explanationZh": "雙方需履約落實協議所訂規範。"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "word": "strategy",
+      "phonetic": "/ˈstrætədʒi/",
+      "partOfSpeech": "n.",
+      "meaningZh": "策略；戰略；計策",
+      "definitionEn": "A detailed plan designed to achieve a long-term goal.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "strategy_ex1",
+          "sentenceEn": "Our marketing strategy targets young professionals in urban regions.",
+          "sentenceZh": "我們的行銷策略鎖定都會區的年輕專業人士。"
+        },
+        {
+          "id": "strategy_ex2",
+          "sentenceEn": "The executive outlined a competitive strategy for digital transformation.",
+          "sentenceZh": "高階主管概述了數位轉型的競爭策略。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "implement",
+          "type": "collocation",
+          "explanationZh": "常搭配為貫徹執行既定的經營策略。"
+        },
+        {
+          "targetWordID": "generate",
+          "type": "collocation",
+          "explanationZh": "策略的目的在於創造市場競爭優勢。"
+        },
+        {
+          "targetWordID": "revenue",
+          "type": "collocation",
+          "explanationZh": "優秀的策略能帶動企業營收增長。"
+        },
+        {
+          "targetWordID": "negotiation",
+          "type": "collocation",
+          "explanationZh": "指商務協商時採用的議價方針。"
+        }
+      ]
+    },
+    {
+      "id": "generate",
+      "word": "generate",
+      "phonetic": "/ˈdʒenəreɪt/",
+      "partOfSpeech": "v.",
+      "meaningZh": "產生；創造；引起",
+      "definitionEn": "To produce or cause something to begin or exist.",
+      "categoryID": "toeic_core",
+      "examples": [
+        {
+          "id": "generate_ex1",
+          "sentenceEn": "The new subscription model helps generate consistent cash flow.",
+          "sentenceZh": "新的訂閱制模式有助於創造穩定的現金流。"
+        },
+        {
+          "id": "generate_ex2",
+          "sentenceEn": "Word-of-mouth marketing generated huge interest among potential buyers.",
+          "sentenceZh": "口碑行銷在潛在買家之間引發了極大興趣。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "revenue",
+          "type": "collocation",
+          "explanationZh": "多益極高頻搭配：產生或創造營收。"
+        },
+        {
+          "targetWordID": "profit",
+          "type": "collocation",
+          "explanationZh": "商務搭配指創造實質的利潤回報。"
+        },
+        {
+          "targetWordID": "implement",
+          "type": "collocation",
+          "explanationZh": "執行方案落實後將產生相應成效。"
+        },
+        {
+          "targetWordID": "strategy",
+          "type": "collocation",
+          "explanationZh": "策略性作為旨在產生長遠經濟價值。"
+        }
+      ]
+    },
+    {
+      "id": "specification",
+      "word": "specification",
+      "phonetic": "/ˌspɛsəfəˈkeʃən/",
+      "partOfSpeech": "n.",
+      "meaningZh": "規格；詳情；規範",
+      "definitionEn": "A detailed description of the design and materials used to make something.",
+      "categoryID": "junior_high_basic",
+      "examples": [
+        {
+          "id": "specification_ex1",
+          "sentenceEn": "Please check the technical specifications before purchasing the new computer.",
+          "sentenceZh": "購買新電腦前，請先仔細檢查技術規格。"
+        },
+        {
+          "id": "specification_ex2",
+          "sentenceEn": "The engineer built the model strictly according to the client's specifications.",
+          "sentenceZh": "工程師完全按照客戶的規格要求打造該模型。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "specify",
+          "type": "derivative",
+          "explanationZh": "動詞形式，表示具體指明或詳述"
+        },
+        {
+          "targetWordID": "requirement",
+          "type": "synonym",
+          "explanationZh": "皆可用於指稱工作或製造上的必備要求"
+        },
+        {
+          "targetWordID": "standard",
+          "type": "synonym",
+          "explanationZh": "皆指品質、尺寸或設計應達成的準則"
+        },
+        {
+          "targetWordID": "material",
+          "type": "collocation",
+          "explanationZh": "常搭配說明製作規格所採用的材料"
+        },
+        {
+          "targetWordID": "feature",
+          "type": "collocation",
+          "explanationZh": "產品規格中常條列各項特點與功能"
+        }
+      ]
+    },
+    {
+      "id": "specify",
+      "word": "specify",
+      "phonetic": "/ˈspɛsəˌfaɪ/",
+      "partOfSpeech": "v.",
+      "meaningZh": "具體說明；明確指出",
+      "definitionEn": "To state clearly and definitely.",
+      "categoryID": "junior_high_basic",
+      "examples": [
+        {
+          "id": "specify_ex1",
+          "sentenceEn": "The contract did not specify the exact delivery date.",
+          "sentenceZh": "該合約未明確載明確切的交貨日期。"
+        },
+        {
+          "id": "specify_ex2",
+          "sentenceEn": "You need to specify which color and size you want.",
+          "sentenceZh": "你需要具體說明想要的顏色和尺寸。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "specification",
+          "type": "derivative",
+          "explanationZh": "名詞形式，表示詳細規格或規範"
+        },
+        {
+          "targetWordID": "requirement",
+          "type": "collocation",
+          "explanationZh": "常用於動詞搭配，表示具體指明必備條件"
+        },
+        {
+          "targetWordID": "standard",
+          "type": "collocation",
+          "explanationZh": "用於清楚制定或說明必須達到的標準"
+        },
+        {
+          "targetWordID": "feature",
+          "type": "collocation",
+          "explanationZh": "具體列舉並說明產品具有的特色"
+        }
+      ]
+    },
+    {
+      "id": "requirement",
+      "word": "requirement",
+      "phonetic": "/rɪˈkwaɪərmənt/",
+      "partOfSpeech": "n.",
+      "meaningZh": "要求；必要條件；規定",
+      "definitionEn": "Something that is needed, must be done, or is demanded by a rule.",
+      "categoryID": "junior_high_basic",
+      "examples": [
+        {
+          "id": "requirement_ex1",
+          "sentenceEn": "Fluency in English is an essential requirement for this job.",
+          "sentenceZh": "流利的英文是這份工作的基本要求。"
+        },
+        {
+          "id": "requirement_ex2",
+          "sentenceEn": "All products must satisfy official safety requirements.",
+          "sentenceZh": "所有產品都必須符合官方的安全規定。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "specification",
+          "type": "synonym",
+          "explanationZh": "規格書通常條列製造與品質的必要規定"
+        },
+        {
+          "targetWordID": "standard",
+          "type": "synonym",
+          "explanationZh": "兩者常互換使用，表示需遵守的規範標準"
+        },
+        {
+          "targetWordID": "specify",
+          "type": "derivative",
+          "explanationZh": "動詞常搭配使用，表示詳細指明各項要求"
+        },
+        {
+          "targetWordID": "material",
+          "type": "collocation",
+          "explanationZh": "常出現在工程中指選用材料的硬性規定"
+        }
+      ]
+    },
+    {
+      "id": "standard",
+      "word": "standard",
+      "phonetic": "/ˈstændɚd/",
+      "partOfSpeech": "n.",
+      "meaningZh": "標準；水平；準則",
+      "definitionEn": "A level of quality or attainment regarded as usual or desirable.",
+      "categoryID": "junior_high_basic",
+      "examples": [
+        {
+          "id": "standard_ex1",
+          "sentenceEn": "This hotel maintains a high standard of service for every guest.",
+          "sentenceZh": "這間飯店為每位賓客維持極高水準的服務。"
+        },
+        {
+          "id": "standard_ex2",
+          "sentenceEn": "The device meets international safety standards.",
+          "sentenceZh": "該設備符合國際安全標準。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "specification",
+          "type": "synonym",
+          "explanationZh": "規格常作為檢驗是否符合標準的客觀依據"
+        },
+        {
+          "targetWordID": "requirement",
+          "type": "synonym",
+          "explanationZh": "兩者皆指評估品質或合格與否的門檻"
+        },
+        {
+          "targetWordID": "specify",
+          "type": "collocation",
+          "explanationZh": "在規則或條款中明確規定標準"
+        },
+        {
+          "targetWordID": "material",
+          "type": "collocation",
+          "explanationZh": "形容製造所使用的原料符合合格標準"
+        }
+      ]
+    },
+    {
+      "id": "material",
+      "word": "material",
+      "phonetic": "/məˈtɪriəl/",
+      "partOfSpeech": "n.",
+      "meaningZh": "材料；原料；資料",
+      "definitionEn": "The matter from which a thing is or can be made.",
+      "categoryID": "junior_high_basic",
+      "examples": [
+        {
+          "id": "material_ex1",
+          "sentenceEn": "Wood and steel are common materials used in modern construction.",
+          "sentenceZh": "木材和鋼鐵是現代建築中常用的材料。"
+        },
+        {
+          "id": "material_ex2",
+          "sentenceEn": "This jacket is made of a waterproof and breathable material.",
+          "sentenceZh": "這件夾克是由防水且透氣的材料製成的。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "specification",
+          "type": "collocation",
+          "explanationZh": "原料與材質是產品規格表中最核心的項目"
+        },
+        {
+          "targetWordID": "requirement",
+          "type": "collocation",
+          "explanationZh": "工程中常對原物料品質提出具體要求"
+        },
+        {
+          "targetWordID": "standard",
+          "type": "collocation",
+          "explanationZh": "施工材料必須達到特定品質標準才能使用"
+        },
+        {
+          "targetWordID": "feature",
+          "type": "collocation",
+          "explanationZh": "材質特性直接決定了成品的耐用度與功能"
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "word": "feature",
+      "phonetic": "/ˈfitʃɚ/",
+      "partOfSpeech": "n.",
+      "meaningZh": "特色；特徵；功能",
+      "definitionEn": "A distinctive attribute or aspect of something.",
+      "categoryID": "junior_high_basic",
+      "examples": [
+        {
+          "id": "feature_ex1",
+          "sentenceEn": "The key feature of this smartphone is its long battery life.",
+          "sentenceZh": "這款智慧型手機的主要特色是長效的電池續航力。"
+        },
+        {
+          "id": "feature_ex2",
+          "sentenceEn": "Our newly designed app includes several helpful learning features.",
+          "sentenceZh": "我們新設計的應用程式包含數個實用的學習功能。"
+        }
+      ],
+      "relations": [
+        {
+          "targetWordID": "specification",
+          "type": "collocation",
+          "explanationZh": "規格說明書中通常會詳細列出產品的特色"
+        },
+        {
+          "targetWordID": "specify",
+          "type": "collocation",
+          "explanationZh": "向客戶逐一清楚說明產品具備的各項特色"
+        },
+        {
+          "targetWordID": "standard",
+          "type": "collocation",
+          "explanationZh": "出廠基本配置或必備功能常被稱為標準特色"
+        },
+        {
+          "targetWordID": "material",
+          "type": "collocation",
+          "explanationZh": "材質的特殊性質往往構成產品的主要賣點"
+        }
+      ]
+    }
+  ]
+}
