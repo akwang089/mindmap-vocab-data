@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-15T13:28:12Z",
+  "version": 17,
+  "updatedAt": "2026-12-15T14:45:10Z",
   "categories": [
     {
       "id": "junior_high_basic",
@@ -8,7 +8,8 @@
       "subtitle": "核心字族與日常高頻字彙",
       "iconName": "graduationcap.fill",
       "rootWordID": "specification",
-      "isProOnly": false
+      "isProOnly": false,
+      "isEnabled": false
     },
     {
       "id": "toeic_450",
@@ -16,7 +17,8 @@
       "subtitle": "辦公室日常與基礎商務字彙",
       "iconName": "briefcase.fill",
       "rootWordID": "appointment",
-      "isProOnly": false
+      "isProOnly": false,
+      "isEnabled": true
     },
     {
       "id": "toeic_600",
@@ -24,7 +26,8 @@
       "subtitle": "會議溝通、客戶服務與書信",
       "iconName": "envelope.open.fill",
       "rootWordID": "manufacture",
-      "isProOnly": false
+      "isProOnly": false,
+      "isEnabled": true
     },
     {
       "id": "toeic_730",
@@ -32,7 +35,8 @@
       "subtitle": "專案管理、行銷企劃與談判",
       "iconName": "chart.bar.fill",
       "rootWordID": "income",
-      "isProOnly": true
+      "isProOnly": true,
+      "isEnabled": true
     },
     {
       "id": "toeic_860",
@@ -40,7 +44,8 @@
       "subtitle": "跨國併購、財務報表與管理",
       "iconName": "crown.fill",
       "rootWordID": "ambiguous",
-      "isProOnly": true
+      "isProOnly": true,
+      "isEnabled": true
     },
     {
       "id": "toeic_900",
@@ -48,7 +53,8 @@
       "subtitle": "商業法務、經濟趨勢與高階詞彙",
       "iconName": "star.circle.fill",
       "rootWordID": "abate",
-      "isProOnly": true
+      "isProOnly": true,
+      "isEnabled": true
     }
   ],
   "words": [
